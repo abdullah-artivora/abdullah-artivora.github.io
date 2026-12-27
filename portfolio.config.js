@@ -9,7 +9,7 @@ window.PORTFOLIO = {
  "portrait": "portrait.jpg",
  "alternatePortrait": "",
  "links": {
-  "whatsapp": "https://wa.me/923044569045",
+  "whatsapp": "https://wa.me/923114984733",
   "facebook": "https://www.facebook.com/share/1H4qcKizAH/",
   "linkedin": "https://www.linkedin.com/in/artivora-studio-21712a44a"
  },
